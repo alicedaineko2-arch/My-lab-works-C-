@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "variant2-1\\x64\\Debug\\variant2-1.obj",
+            "outputs": [
+                "variant2-1\\x64\\Debug\\variant2-1.cpp.obj.dt.module.json",
+                "variant2-1\\x64\\Debug\\variant2-1.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
